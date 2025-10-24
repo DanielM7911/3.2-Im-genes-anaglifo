@@ -1,0 +1,39 @@
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+h2 {
+  margin-top: 20px;
+}
+
+/* Estilo general de las imágenes */
+.carousel-item img {
+  max-height: 450px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Estilo del footer */
+.footer {
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+/* Modal de imagen ampliada */
+.modal-content {
+  background: rgba(0, 0, 0, 0.8);
+  border: none;
+}
+
+#modalImage {
+  max-height: 90vh;
+  transition: transform 0.3s ease;
+}
+
+#modalImage:hover {
+  transform: scale(1.03);
+}
